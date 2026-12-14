@@ -2,8 +2,8 @@
 
 A frontend book catalogue where visitors can search, filter by genre, sort, read book details and save books to a personal reading list. Final project for the course "Introduction to Web Design".
 
-**Live site (Vercel):** https://your-project.vercel.app
-**Author:** Your Full Name
+**Live site (Vercel):** [https://your-project.vercel.app](https://bookspace-flax.vercel.app)
+**Author:** Kravtsov Yaroslav
 
 ## Purpose
 
