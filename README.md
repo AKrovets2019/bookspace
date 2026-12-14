@@ -2,7 +2,7 @@
 
 A frontend book catalogue where visitors can search, filter by genre, sort, read book details and save books to a personal reading list. Final project for the course "Introduction to Web Design".
 
-**Live site (Vercel):** [https://your-project.vercel.app](https://bookspace-flax.vercel.app)
+**Live site (Vercel):** [[https://bookspace-flax.vercel.app](https://bookspace-flax.vercel.app)]
 **Author:** Kravtsov Yaroslav
 
 ## Purpose
@@ -12,7 +12,7 @@ To demonstrate semantic HTML, CSS, the box model, Flexbox and Grid, responsive d
 ## Features
 
 - Search by title or author
-- Filter by genre (Romance, Sci-fi, Novel, History, Fairy tales)
+- Filter by genre (Romance, Sci-fi, Novel, Pjilosophy, Fairy tales, Fantasy)
 - Sort by title, rating or year
 - Book details in a modal window
 - Reading list with add, remove and clear actions
